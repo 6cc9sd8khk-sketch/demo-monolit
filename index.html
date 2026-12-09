@@ -13,7 +13,7 @@
 <main>
 <style>
 .hero{height:100svh;min-height:620px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:40px;overflow:hidden}
-.hero .bg{position:absolute;inset:0}.hero .bg svg{transform:scale(1.15);transition:transform .1s linear}
+.hero .bg{position:absolute;inset:0}.hero .bg img{transform:scale(1.15);transition:transform .1s linear}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),transparent 30%,transparent 50%,rgba(0,0,0,.45))}
 .hero .w{position:relative;z-index:2;color:var(--wh)}
 .hero h1{font-size:clamp(64px,13.5vw,250px);letter-spacing:-.03em}
@@ -26,7 +26,7 @@
 .rail .stk{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .rail .tr{display:flex;gap:30px;padding-left:40px;will-change:transform}
 .rail .it{flex:none;width:min(36vw,520px);text-decoration:none}
-.rail .it .im{aspect-ratio:4/5;overflow:hidden}.rail .it .im svg{transition:transform 1s cubic-bezier(.2,.8,.2,1)}.rail .it:hover .im svg{transform:scale(1.05)}
+.rail .it .im{aspect-ratio:4/5;overflow:hidden}.rail .it .im img{transition:transform 1s cubic-bezier(.2,.8,.2,1)}.rail .it:hover .im img{transform:scale(1.05)}
 .rail .it .cap{display:flex;justify-content:space-between;margin-top:14px;align-items:baseline}.rail .it h3{font-size:32px}
 .rail .hdr{display:flex;justify-content:space-between;align-items:flex-end;padding:0 40px 40px}
 .rail .hdr h2{font-size:clamp(48px,7vw,120px)}
@@ -51,9 +51,9 @@
 </main>
 <script src="app.js"></script>
 <script>
-$('hbg').innerHTML=bld(P[0],0);
-$('tr').innerHTML=P.map(p=>`<a class="it" href="project.html?id=${p.id}" data-cur><div class="im">${bld(p)}</div><div class="cap"><h3>${p.n}</h3><span class="sm">${p.city}, ${p.y}</span></div></a>`).join('');
-const rail=$('rail'),tr=$('tr'),hs=document.querySelector('#hbg svg');
+$('hbg').innerHTML=pim(P[0]);
+$('tr').innerHTML=P.map(p=>`<a class="it" href="project.html?id=${p.id}" data-cur><div class="im">${pim(p)}</div><div class="cap"><h3>${p.n}</h3><span class="sm">${p.city}, ${p.y}</span></div></a>`).join('');
+const rail=$('rail'),tr=$('tr'),hs=document.querySelector('#hbg img');
 function sc(){const y=scrollY;if(hs)hs.style.transform=`scale(${1.15-Math.min(y/innerHeight,1)*.15}) translateY(${y*.15}px)`;
  if(innerWidth<=860)return;const r=rail.getBoundingClientRect(),max=rail.offsetHeight-innerHeight,p=Math.min(Math.max(-r.top/max,0),1);
  tr.style.transform=`translateX(${-p*(tr.scrollWidth-innerWidth+80)}px)`;$('pg').style.width=p*100+'%'}

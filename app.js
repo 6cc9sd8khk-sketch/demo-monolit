@@ -6,6 +6,8 @@ const P=[
  {id:'office',n:'Офис «Ракурс»',t:'Офис',city:'Белград',y:2026,a:'3 200 м²',c:['#B9B5AE','#5A564F','#141312'],k:3,d:'Реконструкция табачной фабрики 1930-х: сохранили кирпич и фермы, добавили стеклянный атриум на всю высоту.'},
  {id:'vinar',n:'Винодельня Тиква',t:'Общественное',city:'Фрушка-Гора',y:2025,a:'2 100 м²',c:['#CBC2B2','#8A7A62','#2C251D'],k:4,d:'Погреба спрятаны в холм, над землёй — только длинная дегустационная галерея с видом на виноградники.'},
  {id:'loft',n:'Лофт на Дорчоле',t:'Интерьер',city:'Белград',y:2024,a:'240 м²',c:['#DAD5CD','#9C958A','#262422'],k:5,d:'Интерьер двухуровневой квартиры: микроцемент, дуб и одна сквозная стальная лестница.'}];
+const PH=['p3','p8','p6','p5','p7','p0'],PX=['p10','p11','p12','p13'];
+function pim(p,v=0){const i=P.indexOf(p);const src=v===0?PH[i]:PX[(i+v)%4];return `<img class="pim" src="img/${src}.webp" alt="${p.n}" loading="lazy">`}
 function bld(p,v=0){const [a,b,c]=p.c,k=p.k;const TR=['','translate(-400 -500) scale(2)','translate(-80 -260) scale(1.5)','translate(-560 -700) scale(2.4)'][v%4];
  const shapes=[
   `<rect x="0" y="560" width="800" height="440" fill="${b}"/><path d="M0 560 L800 470 V560Z" fill="${b}"/><rect x="120" y="380" width="560" height="40" fill="${c}"/><rect x="160" y="420" width="300" height="120" fill="${c}" opacity=".85"/><rect x="460" y="420" width="220" height="120" fill="#A9B4B8" opacity=".6"/><rect x="560" y="420" width="4" height="120" fill="${c}"/>`,

@@ -13,7 +13,7 @@
 <main>
 <style>
 .ph{height:88svh;position:relative;overflow:hidden}.ph .t{position:absolute;left:0;right:0;bottom:40px;color:var(--wh);z-index:2}
-.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.5))}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.4),transparent 25%,transparent 50%,rgba(0,0,0,.55))}
 .ph h1{font-size:clamp(56px,10vw,170px)}
 .dt{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:120px 0}
 .dt dl{display:grid;grid-template-columns:auto 1fr;gap:12px 30px;margin:0;align-content:start}.dt dt{color:var(--g)}.dt dd{margin:0}
@@ -37,12 +37,12 @@
 <script>
 const id=new URLSearchParams(location.search).get('id');const i=Math.max(P.findIndex(p=>p.id===id),0),p=P[i],nx=P[(i+1)%P.length];
 document.title=p.n+' — MONOLIT';
-$('ph').innerHTML=bld(p)+`<div class="w t"><p class="sm"><a href="projects.html" style="text-decoration:none">← Проекты</a> · ${p.t}</p><h1>${p.n}</h1></div>`;
+$('ph').innerHTML=pim(p)+`<div class="w t"><p class="sm"><a href="projects.html" style="text-decoration:none">← Проекты</a> · ${p.t}</p><h1>${p.n}</h1></div>`;
 $('dl').innerHTML=`<dt class="sm">Тип</dt><dd>${p.t}</dd><dt class="sm">Город</dt><dd>${p.city}</dd><dt class="sm">Год</dt><dd>${p.y}</dd><dt class="sm">Площадь</dt><dd>${p.a}</dd><dt class="sm">Статус</dt><dd>${p.y<2026?'Реализован':'Строительство'}</dd>`;
 $('ds').textContent=p.d;
-$('gl').innerHTML=[1,2,3].map(v=>`<div class="rv">${bld(p,v)}</div>`).join('');
+$('gl').innerHTML=[1,2,3].map(v=>`<div class="rv">${pim(p,v)}</div>`).join('');
 const sk=bld(p).replace(/fill="#[0-9A-Fa-f]{6}"/g,'fill="#F2F0EC"').replace(/<rect /g,'<rect stroke="#111" stroke-width="2" ').replace(/<path /g,'<path stroke="#111" stroke-width="2" ');
-$('b1').innerHTML=sk;$('b2').innerHTML=bld(p);
+$('b1').innerHTML=pim(p).replace('class="pim"','class="pim skx"');$('b2').innerHTML=pim(p);
 let drag=false;const ba=$('ba');const mv=x=>{const r=ba.getBoundingClientRect();const k=Math.min(Math.max((x-r.left)/r.width,0),1)*100;$('b2').style.clipPath=`inset(0 0 0 ${k}%)`;$('bh').style.left=k+'%'};
 ba.addEventListener('pointerdown',e=>{drag=true;mv(e.clientX)});addEventListener('pointermove',e=>{if(drag)mv(e.clientX)});addEventListener('pointerup',()=>drag=false);
 $('nx').href='project.html?id='+nx.id;$('nx').innerHTML=`<p class="sm">Следующий проект</p><h2>${nx.n} →</h2>`;reveal();
