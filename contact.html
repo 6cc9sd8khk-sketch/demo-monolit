@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакт — MONOLIT</title>
+<meta name="description" content="Связаться с архитектурным бюро MONOLIT. Белград.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Wix+Madefor+Display:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<style>
+.ct{padding:150px 0 120px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.ct h1{font-size:clamp(56px,8vw,140px)}
+.ct form{display:grid;gap:30px;align-content:start}
+.q{display:grid;gap:12px}.q>span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+.ch{display:flex;gap:8px;flex-wrap:wrap}.ch label{cursor:pointer}.ch input{display:none}.ch span{display:inline-block;border:1px solid #A8A39B;border-radius:100px;padding:10px 18px;font-size:14px;transition:.2s}
+.ch input:checked+span{background:var(--k);color:var(--wh);border-color:var(--k)}
+.ct input[type=text],.ct input[type=tel],.ct textarea{background:none;border:0;border-bottom:1px solid #A8A39B;padding:12px 0;font:400 22px Forum;outline:none;width:100%;color:var(--k)}
+.ct .err{border-color:#9A2B2B!important}
+.ok{display:none}.ok h2{font-size:60px}
+@media(max-width:860px){.ct{grid-template-columns:1fr;padding:120px 0 80px}}
+</style>
+<div class="w ct"><div><h1 class="ln"><span>Начнём</span></h1><h1 class="ln" style="transition-delay:.1s"><span>с участка</span></h1>
+<p style="margin-top:40px;max-width:420px;color:var(--g)">Первая встреча — бесплатно, на участке или в бюро. Расскажите о задаче, мы ответим в течение двух рабочих дней.</p>
+<p class="sm" style="margin-top:40px;line-height:2.2">studio@monolit.example<br>+381 11 000 00 00<br>Белград, Космајска 00</p></div>
+<div><form id="f" novalidate>
+<div class="q"><span>Тип проекта</span><div class="ch">${0}</div></div>
+<div class="q"><span>Бюджет строительства</span><div class="ch" id="bud"></div></div>
+<div class="q"><span>Имя*</span><input type="text" required></div><div class="q"><span>Телефон или e-mail*</span><input type="text" required></div><div class="q"><span>Пара слов о задаче</span><textarea rows="2"></textarea></div>
+<button class="btn" style="justify-self:start">Отправить →</button></form>
+<div class="ok" id="ok"><h2>Спасибо.</h2><p style="margin-top:14px;color:var(--g)">Мы изучим задачу и свяжемся с вами в течение двух рабочих дней.</p></div></div></div>
+</main>
+<script src="app.js"></script>
+<script>
+const ch=(n,L)=>L.map((t,i)=>`<label><input type="radio" name="${n}" ${i?'':'checked'}><span>${t}</span></label>`).join('');
+document.querySelector('.ch').innerHTML=ch('t',['Частный дом','Жильё','Общественное','Интерьер','Реконструкция']);$('bud').innerHTML=ch('b',['до € 300 тыс.','€ 300 тыс. – 1 млн','более € 1 млн','пока не знаю']);
+$('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=!i.value.trim();i.classList.toggle('err',b);if(b)ok=false});if(ok){e.target.style.display='none';$('ok').style.display='block'}};reveal();
+</script>
+</body></html>
