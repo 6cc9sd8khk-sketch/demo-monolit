@@ -3,40 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Контакт — MONOLIT</title>
-<meta name="description" content="Связаться с архитектурным бюро MONOLIT. Белград.">
+<title>Контакты — MONOLIT architects</title>
+<meta name="description" content="Расскажите об участке — архитектор бюро MONOLIT свяжется с вами в течение дня.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23121212%22/%3E%3Cpath d=%22M8 24V9l8 9 8-9v15%22 fill=%22none%22 stroke=%22%23E6E3DC%22 stroke-width=%221.6%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=Wix+Madefor+Display:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=IBM+Plex+Mono:wght@400;500&family=Wix+Madefor+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<style>
-.ct{padding:150px 0 120px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.ct h1{font-size:clamp(56px,8vw,140px)}
-.ct form{display:grid;gap:30px;align-content:start}
-.q{display:grid;gap:12px}.q>span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
-.ch{display:flex;gap:8px;flex-wrap:wrap}.ch label{cursor:pointer}.ch input{display:none}.ch span{display:inline-block;border:1px solid #A8A39B;border-radius:100px;padding:10px 18px;font-size:14px;transition:.2s}
-.ch input:checked+span{background:var(--k);color:var(--wh);border-color:var(--k)}
-.ct input[type=text],.ct input[type=tel],.ct textarea{background:none;border:0;border-bottom:1px solid #A8A39B;padding:12px 0;font:400 22px Forum;outline:none;width:100%;color:var(--k)}
-.ct .err{border-color:#9A2B2B!important}
-.ok{display:none}.ok h2{font-size:60px}
-@media(max-width:860px){.ct{grid-template-columns:1fr;padding:120px 0 80px}}
-</style>
-<div class="w ct"><div><h1 class="ln"><span>Начнём</span></h1><h1 class="ln" style="transition-delay:.1s"><span>с участка</span></h1>
-<p style="margin-top:40px;max-width:420px;color:var(--g)">Первая встреча — бесплатно, на участке или в бюро. Расскажите о задаче, мы ответим в течение двух рабочих дней.</p>
-<p class="sm" style="margin-top:40px;line-height:2.2">studio@monolit.example<br>+381 11 000 00 00<br>Белград, Космајска 00</p></div>
-<div><form id="f" novalidate>
-<div class="q"><span>Тип проекта</span><div class="ch">${0}</div></div>
-<div class="q"><span>Бюджет строительства</span><div class="ch" id="bud"></div></div>
-<div class="q"><span>Имя*</span><input type="text" required></div><div class="q"><span>Телефон или e-mail*</span><input type="text" required></div><div class="q"><span>Пара слов о задаче</span><textarea rows="2"></textarea></div>
-<button class="btn" style="justify-self:start">Отправить →</button></form>
-<div class="ok" id="ok"><h2>Спасибо.</h2><p style="margin-top:14px;color:var(--g)">Мы изучим задачу и свяжемся с вами в течение двух рабочих дней.</p></div></div></div>
+<body data-page="contact">
+<div class="pt gbg" id="pt" aria-hidden="true"><i class="pt-c"></i><i class="pt-c"></i><i class="pt-c"></i><i class="pt-c"></i><div class="pt-in"><span class="pt-t">MONOLIT</span><i class="pt-l"></i><div class="pt-row mono"><span class="pt-n">М 1:1000</span><span>Белград · 2011–2026</span></div></div></div>
+<div class="k-bar"></div><div class="k-grain"></div>
+<main id="top">
+<section class="ct-hd w"><p class="mono lab">(Контакты)</p><h1 data-split>Начнём<br>с участка</h1></section>
+<section class="ct-g w">
+ <div class="fm ct-f">
+ <form id="fm" novalidate>
+  <div class="fl"><input id="nm" name="nm" placeholder=" " autocomplete="name"><label for="nm">Как вас зовут</label></div>
+  <div class="fl"><input id="ph" name="ph" placeholder=" " autocomplete="tel"><label for="ph">Телефон, Telegram или почта</label></div>
+  <fieldset class="fs"><legend class="mono">Что проектируем</legend><div class="ch"><label><input type="radio" name="type" value="Частный дом" checked><span>Частный дом</span></label><label><input type="radio" name="type" value="Жильё"><span>Жильё</span></label><label><input type="radio" name="type" value="Общественное"><span>Общественное</span></label><label><input type="radio" name="type" value="Интерьер"><span>Интерьер</span></label><label><input type="radio" name="type" value="Реконструкция"><span>Реконструкция</span></label></div></fieldset>
+  <div class="rg"><div class="rg-t"><span class="mono">Площадь участка или здания</span><b id="arv">1 200 м²</b></div><input id="ar" name="ar" type="range" min="100" max="5000" step="50" value="1200" aria-label="Площадь участка"></div>
+  <fieldset class="fs"><legend class="mono">Бюджет на строительство</legend><div class="ch"><label><input type="radio" name="bud" value="до € 300 тыс."><span>до € 300 тыс.</span></label><label><input type="radio" name="bud" value="€ 300 тыс. – 1 млн"><span>€ 300 тыс. – 1 млн</span></label><label><input type="radio" name="bud" value="более € 1 млн"><span>более € 1 млн</span></label><label><input type="radio" name="bud" value="пока не знаю" checked><span>пока не знаю</span></label></div></fieldset>
+  <div class="fl"><textarea id="ab" name="ab" rows="3" placeholder=" "></textarea><label for="ab">Пара слов об участке</label></div>
+  <button class="btn" type="submit" data-mag><span>Отправить заявку</span><i>→</i></button>
+ </form>
+ <div class="fm-ok"><p class="mono lab">(Заявка принята)</p><h3>Спасибо, <span id="okn"></span>.</h3><p>Архитектор бюро свяжется с вами в течение рабочего дня и предложит приехать на участок.</p></div>
+ </div>
+ <aside class="plan" id="plan" data-xh><div class="plan-b gbg"><svg viewBox="0 0 400 400" aria-label="Схема участка">
+  <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#121212" stroke-width="1"/></pattern>
+  <pattern id="hatch2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#C4432A" stroke-width=".8"/></pattern></defs>
+  <line class="gl" x1="40" y1="0" x2="40" y2="400"/><line class="gl" x1="360" y1="0" x2="360" y2="400"/><line class="gl" x1="0" y1="40" x2="400" y2="40"/><line class="gl" x1="0" y1="360" x2="400" y2="360"/>
+  <line x1="0" y1="372" x2="400" y2="372" stroke="#121212" stroke-dasharray="14 6"/><text x="48" y="390">ДОРОГА</text>
+  <rect id="plot" x="90" y="130" width="220" height="160"/><g id="hs"></g>
+  <g id="dwg"><text id="dw" class="red" x="200" y="0" text-anchor="middle"></text></g><g id="dhg"><text id="dh" class="red" x="0" y="214"></text></g>
+  <g><path class="tr" d="M362 18 L370 42 L362 36 L354 42Z"/><text x="358" y="58">С</text></g>
+ </svg><div class="stampok">ПРИНЯТО<br>В РАБОТУ</div></div>
+ <div class="plan-c mono"><span id="plc">Частный дом</span><span>Ваш участок · М 1:500</span></div></aside>
+</section>
+<section class="ci w"><div class="ci-im" data-img><img src="img/p10.webp" alt="Бетонная галерея" loading="lazy"></div><div class="ci-t">
+ <div><p class="mono">Студия</p><p>Белград,<br>Космајска 00</p></div>
+ <div><p class="mono">Почта</p><p><a href="mailto:studio@monolit.example">studio@<br>monolit.example</a></p></div>
+ <div><p class="mono">Телефон</p><p><a href="tel:+381110000000">+381 11 000 00 00</a></p></div>
+ <div><p class="mono">Часы</p><p>Пн–Пт<br>10:00–19:00</p></div></div></section>
 </main>
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script><script src="js/kit.js"></script>
 <script src="app.js"></script>
-<script>
-const ch=(n,L)=>L.map((t,i)=>`<label><input type="radio" name="${n}" ${i?'':'checked'}><span>${t}</span></label>`).join('');
-document.querySelector('.ch').innerHTML=ch('t',['Частный дом','Жильё','Общественное','Интерьер','Реконструкция']);$('bud').innerHTML=ch('b',['до € 300 тыс.','€ 300 тыс. – 1 млн','более € 1 млн','пока не знаю']);
-$('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=!i.value.trim();i.classList.toggle('err',b);if(b)ok=false});if(ok){e.target.style.display='none';$('ok').style.display='block'}};reveal();
-</script>
-</body></html>
+</body>
+</html>

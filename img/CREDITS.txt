@@ -10,3 +10,4 @@ p11.webp  Monotone concrete building — ? (rawpixel, cc0) https://www.rawpixel.
 p12.webp  Minimalist Interior — Travel Adventures (stocksnap, cc0) https://stocksnap.io/photo/minimalist-interior-6HFG9L6JGC
 p13.webp  minimalist interior long white table — ? (rawpixel, cc0) https://www.rawpixel.com/image/3284690/free-photo-image-office-living-room-interior-design
 p5.webp  Modern Architecture — One Idea LLC (stocksnap, cc0) https://stocksnap.io/photo/modern-architecture-5KVKHWWVEB
+s-*.webp  — карандашные эскизы, сделаны из тех же фото (обработка контуров).
