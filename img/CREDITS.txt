@@ -1,13 +1,13 @@
-Фото: CC0 / public domain (через Openverse). Свободное использование, атрибуция не требуется.
+Фото: CC0 / public domain (StockSnap, WordPress Photo Directory, Wikimedia Commons через Openverse). Атрибуция не требуется.
 
 p0.webp  Modern Architecture — Burst (stocksnap, cc0) https://stocksnap.io/photo/modern-architecture-NWN0VBXEV4
 p3.webp  Modern Architecture — The Building Envelope (stocksnap, cc0) https://stocksnap.io/photo/modern-architecture-KXX7QGSZKL
 p6.webp  Concrete Building — One Idea LLC (stocksnap, cc0) https://stocksnap.io/photo/concrete-building-DVNUJHG6EP
 p7.webp  Concrete Building — One Idea LLC (stocksnap, cc0) https://stocksnap.io/photo/concrete-building-DUC8CEDACQ
-p8.webp  gray concrete building columns its — ? (rawpixel, cc0) https://www.rawpixel.com/image/3285881/free-photo-image-architecture-wall-brick
-p10.webp  dark corner vast concrete building — ? (rawpixel, cc0) https://www.rawpixel.com/image/3303786/free-photo-image-window-alley
-p11.webp  Monotone concrete building — ? (rawpixel, cc0) https://www.rawpixel.com/image/6023193/photo-image-public-domain-black-concrete
+p8.webp  A rectangular window framed by concrete walls, showcasing a corridor lined with tall, slender columns and soft, natural lighting. The perspective creates a sense of depth as the corridor extends into the distance, with minimalistic design elements and a smooth floor visible. — Olesja Debrova (wordpress, cc0) https://wordpress.org/photos/photo/868690bb6f/
+p10.webp  Modern Concrete — Matt Bango (stocksnap, cc0) https://stocksnap.io/photo/modern-concrete-GNGO0JPPTH
+p11.webp  City Building — The Building Envelope (stocksnap, cc0) https://stocksnap.io/photo/city-building-ASBLAB40D2
 p12.webp  Minimalist Interior — Travel Adventures (stocksnap, cc0) https://stocksnap.io/photo/minimalist-interior-6HFG9L6JGC
-p13.webp  minimalist interior long white table — ? (rawpixel, cc0) https://www.rawpixel.com/image/3284690/free-photo-image-office-living-room-interior-design
+p13.webp  Vase Wall — Chimene Gaspar (stocksnap, cc0) https://stocksnap.io/photo/vase-wall-JGTJS8KF6Q
 p5.webp  Modern Architecture — One Idea LLC (stocksnap, cc0) https://stocksnap.io/photo/modern-architecture-5KVKHWWVEB
 s-*.webp  — карандашные эскизы, сделаны из тех же фото (обработка контуров).
