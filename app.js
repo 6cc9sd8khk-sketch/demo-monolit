@@ -1,3 +1,4 @@
+gsap.globalTimeline.timeScale(1.7); // MONOLIT: анимации быстрее
 /* MONOLIT v2 — общий сценарий для 4 страниц */
 (()=>{
 const {$,$$,reduce,fine}=Kit;Kit.hold=!reduce;
@@ -252,7 +253,7 @@ Kit.ready(()=>{
 
   if(PAGE==='home'){
     rh();
-    gsap.timeline({onUpdate:rh,scrollTrigger:{trigger:'#hero',start:'top top',end:()=>'+='+innerHeight*2.6,pin:true,scrub:.7,refreshPriority:2}})
+    gsap.timeline({onUpdate:rh,scrollTrigger:{trigger:'#hero',start:'top top',end:()=>'+='+innerHeight*1.6,pin:true,scrub:.6,refreshPriority:2}})
       .to(hst,{rise:1,duration:1.3,ease:'none'}).to(hst,{open:1,duration:1,ease:'power2.inOut'}).to({},{duration:.25});
 
     /* бюро */

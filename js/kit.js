@@ -24,7 +24,7 @@ const K=window.Kit={$,$$,reduce,fine,lenis:null,_q:[],ready(fn){this._done?fn():
 
 /* плавный скролл */
 if(!reduce&&window.Lenis){
-  const l=K.lenis=new Lenis({lerp:.2,wheelMultiplier:1.05});
+  const l=K.lenis=new Lenis({lerp:.13,wheelMultiplier:1.25,touchMultiplier:1.4});
   l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
 }
 K.scrollTo=(t,o={})=>K.lenis?K.lenis.scrollTo(t,{duration:.8,offset:o.offset||0}):(typeof t==='number'?scrollTo({top:t}):t.scrollIntoView());
