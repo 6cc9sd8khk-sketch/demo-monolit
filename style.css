@@ -297,3 +297,11 @@ button,input,textarea{font:inherit;color:inherit}
   html{scroll-behavior:auto}
   .wk .op img,.slot{transition:none}
 }
+
+/* читаемость: обычный текст лежит над солнцем, заголовки остаются «в бетоне» */
+html{--ink2:#2f2b27}
+main p,main dl,main ol,main ul,.cap,.wk-t,.wk-s,.small,.hint,.srv-i .pr,.srv-i a,.mt-d,.sw p,.flt,.flt-n,.wk-m,.pd-facts,.ct-a,.fl,.fs,.chips{position:relative;z-index:6}
+.wk-t span,.cap,.small,.sw p,.srv-i .pr span,.mt-d span,.pj-g .wk-m,.pd-nav span,.flt-n,.hint{font-size:15px;font-weight:500}
+.wk-s,.about-p,.srv-i p,.mt-x{font-size:16.5px}
+.wk-s{font-size:16px}
+main p,.cap,.wk-s,.small{text-shadow:0 0 1px rgba(214,210,203,.9),0 0 10px rgba(214,210,203,.55)}
