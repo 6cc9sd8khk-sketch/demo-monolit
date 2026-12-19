@@ -1,58 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MONOLIT — архитектурное бюро, Москва</title>
-<meta name="description" content="Архитектура частных домов, жилых комплексов и общественных пространств. Москва, с 2011 года.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23121212%22/%3E%3Cpath d=%22M8 24V9l8 9 8-9v15%22 fill=%22none%22 stroke=%22%23E6E3DC%22 stroke-width=%221.6%22/%3E%3C/svg%3E">
+<meta name="description" content="Архитектурное бюро MONOLIT: частные дома, жильё и общественные здания по всей России. Начинаем с участка: рельеф, ветер и где солнце в семь утра.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c9c5be'/%3E%3Cpath d='M4 26V6h24v20' fill='none' stroke='%2323211e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23e9a25c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=IBM+Plex+Mono:wght@400;500&family=Wix+Madefor+Display:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="js/kit.css?v=3">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Tenor+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body data-page="home">
-<div class="pt gbg" id="pt" aria-hidden="true"><i class="pt-c"></i><i class="pt-c"></i><i class="pt-c"></i><i class="pt-c"></i><div class="pt-in"><span class="pt-t">MONOLIT</span><i class="pt-l"></i><div class="pt-row mono"><span class="pt-n">М 1:1000</span><span>Москва · 2011–2026</span></div></div></div>
-<div class="k-bar"></div><div class="k-grain"></div>
-<main id="top">
-<section id="hero" data-xh>
- <div class="gbg"></div>
- <div class="stage"><img id="hsk" src="img/s-p3.webp" alt=""><img id="hph" src="img/p3.webp" alt="Дом на хребте, Сочи"></div>
- <div class="dims" id="dims"></div>
- <i class="pen"></i><div id="lvl"><span class="mono">отм. +0,000</span></div>
- <div class="tb"><b>MONOLIT</b><span>Лист 01</span><span>Дом на хребте</span><span>М 1:200</span><span>Стадия</span><span class="stg">Эскиз</span></div>
- <div class="h-tx"><p class="mono"><span>Архитектурное бюро</span><span>Москва</span><span>с 2011</span></p><h1>Тишина <em>в бетоне</em></h1>
-  <p class="h-lead">Проектируем частные дома, жильё и общественные здания по всей России — от первого эскиза до ключей.</p><p class="h-sc mono"><i></i>Листайте — здание построится</p></div>
- <div class="h-cap"><div><p class="mono">Лист 01 · Частный дом · Сочи, 2025</p><h2>Дом на хребте</h2></div><a class="lnk" href="project.html?id=vrh">Смотреть проект <i>→</i></a></div>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+
+<section class="hero g" id="top" aria-labelledby="h1">
+  <svg class="relief" id="relief" viewBox="0 0 1000 170" aria-hidden="true">
+    <defs>
+      <filter id="cast" x="-3%" y="-12%" width="106%" height="124%" color-interpolation-filters="sRGB">
+        <feFlood flood-color="#2a251f" flood-opacity=".07"/><feComposite in2="SourceAlpha" operator="in" result="floor"/>
+        <feOffset id="fo-sh" in="SourceAlpha" dx="10" dy="6" result="o1"/>
+        <feComposite in="SourceAlpha" in2="o1" operator="out" result="sh"/>
+        <feGaussianBlur id="fo-bl" in="sh" stdDeviation="1.4" result="shb"/>
+        <feFlood flood-color="#1b1712" flood-opacity=".5"/><feComposite in2="shb" operator="in" result="shadow"/>
+        <feOffset id="fo-hl" in="SourceAlpha" dx="-1.6" dy="-1" result="o2"/>
+        <feComposite in="SourceAlpha" in2="o2" operator="out" result="hl"/>
+        <feFlood flood-color="#fffaf0" flood-opacity=".7"/><feComposite in2="hl" operator="in" result="hil"/>
+        <feOffset id="fo-lip" in="SourceAlpha" dx="1.2" dy="1.2" result="o3"/>
+        <feComposite in="o3" in2="SourceAlpha" operator="out" result="lip"/>
+        <feFlood flood-color="#fff" flood-opacity=".3"/><feComposite in2="lip" operator="in" result="lipl"/>
+        <feMerge><feMergeNode in="floor"/><feMergeNode in="shadow"/><feMergeNode in="hil"/><feMergeNode in="lipl"/></feMerge>
+      </filter>
+    </defs>
+    <text id="relief-t" x="500" y="150" text-anchor="middle" font-size="190" stroke="#000" stroke-width="5" filter="url(#cast)">MONOLIT</text>
+  </svg>
+
+  <div class="hero-t c">
+    <h1 class="cast" id="h1">Тишина в бетоне</h1>
+    <p class="lead">Архитектурное бюро в&nbsp;Москве. Проектируем частные дома, жильё и&nbsp;общественные здания по&nbsp;всей России. Начинаем не&nbsp;с&nbsp;картинки, а&nbsp;с&nbsp;участка: рельефа, ветра и&nbsp;того, куда падает солнце в&nbsp;семь утра.</p>
+    <div class="acts">
+      <a class="slot" href="contact.html">Обсудить участок</a>
+      <a class="ln" href="projects.html">Смотреть проекты</a>
+    </div>
+  </div>
+
+  <a class="op hero-op" href="project.html?id=vrh" aria-label="Дом на хребте — открыть проект"><img src="img/p11.webp" alt="Угол бетонной стены дома на хребте в косом утреннем солнце" width="1300" height="860"></a>
+  <span class="cap"><b>Дом на хребте</b>Сочи, 2025. Восточная стена в 7:40 утра: ради этой тени мы развернули дом на 12°.</span>
+
+  <p class="hint c"><i aria-hidden="true"></i>Листайте — солнце пойдёт по&nbsp;стене. Внизу слева видно, который час.</p>
 </section>
 
-<section class="sec w" id="about"><div class="ab">
- <p class="lab mono">(01) Бюро</p>
- <div class="ab-im" data-img><img src="img/p0.webp" alt="Бетонные своды, свет сверху" loading="lazy"></div>
- <div class="ab-t"><p class="big" data-scrub-words>Мы проектируем дома, в которых тихо. Бетон, дерево, камень и свет — и ничего лишнего. Каждый проект начинается не с картинки, а с участка: рельефа, ветра и того, куда падает солнце в семь утра.</p>
-  <p class="sm" data-up>Нас одиннадцать: архитекторы, конструктор и дизайнер интерьеров. Ведём проект сами — от первой встречи до сдачи — и бываем на стройке каждую неделю.</p></div>
- <div class="stats"><div class="st"><hr><b data-count="64">64</b><span class="mono">построенных объекта</span></div><div class="st"><hr><b data-count="15">15</b><span class="mono">лет практики</span></div><div class="st"><hr><b data-count="11">11</b><span class="mono">архитекторов в команде</span></div></div>
-</div></section>
-
-<section id="rail"><div class="r-top mono"><span>Масштаб 1:200</span><span>Прокрутите →</span></div>
- <div class="rt" id="rt"><div class="r-in"><p class="mono lab">(02) Избранное</p><h2>Шесть зданий, которые мы любим</h2><p>Каждое начиналось как эскиз на кальке. Листайте — карандаш уступает место бетону.</p><a class="lnk" href="projects.html">Все проекты <i>→</i></a></div></div>
- <div class="ruler"><i class="rm"><span class="mono">Лист 01 / 06</span></i></div></section>
-
-<section class="sec w srv" id="srv"><p class="lab mono">(03) Что мы делаем</p>
-<a class="row" href="contact.html" data-pv="p5"><span class="mono">01</span><h3>Архитектура</h3><p>От концепции до рабочей документации и авторского надзора на стройке.</p><span class="ar">↗</span></a><a class="row" href="contact.html" data-pv="p13"><span class="mono">02</span><h3>Интерьер</h3><p>Проектируем интерьер вместе с домом — чтобы мебель и свет были частью архитектуры.</p><span class="ar">↗</span></a><a class="row" href="contact.html" data-pv="p7"><span class="mono">03</span><h3>Ландшафт</h3><p>Рельеф, подпорные стены, сад и освещение территории.</p><span class="ar">↗</span></a><a class="row" href="contact.html" data-pv="p8"><span class="mono">04</span><h3>Реконструкция</h3><p>Работаем с историческими зданиями: обследование, согласования, адаптация.</p><span class="ar">↗</span></a>
+<section class="about g" id="about" aria-labelledby="about-h">
+  <h2 class="vh" id="about-h">Бюро</h2>
+  <p class="about-q cast c">Мы проектируем дома, в&nbsp;которых тихо. Бетон, дерево, камень и&nbsp;свет — и&nbsp;ничего лишнего.</p>
+  <p class="about-p c">Нас одиннадцать: архитекторы, конструктор и&nbsp;дизайнер интерьеров. С&nbsp;2011 года построили 64 объекта — от&nbsp;дачи на&nbsp;80&nbsp;м² до&nbsp;жилого квартала.</p>
+  <p class="about-p c">Проект ведём сами, от&nbsp;первой встречи до&nbsp;сдачи, и&nbsp;бываем на&nbsp;стройке каждую неделю. Бетон на&nbsp;площадке должен быть тем самым бетоном с&nbsp;чертежа.</p>
 </section>
 
-<section class="w" id="proc" data-xh><div class="prc">
- <div class="prc-l"><p class="lab mono">(04) Метод</p><div class="prc-n"><span>01</span></div><h2>От участка<br>до ключей</h2></div>
- <div class="prc-r"><i class="prc-line"></i>
- <div class="sg"><p class="mono">2 недели</p><h3>Участок</h3><p>Приезжаем на место, снимаем рельеф, смотрим, откуда дует ветер и где встаёт солнце. Проверяем, что и сколько можно строить по документам.</p></div><div class="sg"><p class="mono">4–6 недель</p><h3>Концепция</h3><p>Эскизы от руки, макеты из картона и первые визуализации. Перебираем идеи, пока не останется одна.</p></div><div class="sg"><p class="mono">3–4 месяца</p><h3>Проект</h3><p>Рабочая документация: конструкции, инженерия, узлы. Подбираем подрядчиков и считаем смету.</p></div><div class="sg"><p class="mono">2–3 месяца</p><h3>Разрешения</h3><p>Берём на себя согласования и получение разрешения на строительство.</p></div><div class="sg"><p class="mono">Вся стройка</p><h3>Авторский надзор</h3><p>Каждую неделю — на площадке. Следим, чтобы бетон был тем самым бетоном с чертежа.</p></div>
- </div></div></section>
+<section class="works g" id="works" aria-labelledby="works-h">
+  <div class="sec-h c">
+    <h2 class="cast h2" id="works-h">Шесть зданий</h2>
+    <a class="ln" href="projects.html">Все проекты с&nbsp;фильтром</a>
+  </div>
+  <div class="wk-g g" id="wk-g" style="grid-column:1/-1"></div>
+</section>
 
-<div class="mq" data-marquee><div class="mq-t"><div><span>Бетон</span><span>Известняк</span><span>Дуб</span><span>Сталь</span><span>Стекло</span><span>Свет</span></div><div aria-hidden="true"><span>Бетон</span><span>Известняк</span><span>Дуб</span><span>Сталь</span><span>Стекло</span><span>Свет</span></div></div></div>
+<section class="srv g" id="srv" aria-labelledby="srv-h">
+  <div class="sec-h c"><h2 class="cast h2" id="srv-h">Что проектируем и&nbsp;сколько это стоит</h2></div>
+  <article class="srv-i">
+    <h3 class="cast h3">Архитектура</h3>
+    <p>Дом или здание целиком: концепция, проект, рабочая документация для стройки.</p>
+    <p class="pr">от 3 500 ₽ за м²<span>дом 250 м² — около 9 месяцев до&nbsp;разрешения</span></p>
+    <a class="ln" href="contact.html?t=house">Обсудить дом</a>
+  </article>
+  <article class="srv-i">
+    <h3 class="cast h3">Интерьер</h3>
+    <p>Проектируем вместе с&nbsp;архитектурой, чтобы мебель и&nbsp;свет были частью дома, а&nbsp;не&nbsp;добавкой к&nbsp;нему.</p>
+    <p class="pr">от 5 000 ₽ за м²<span>квартира 120 м² — 3–4 месяца</span></p>
+    <a class="ln" href="contact.html?t=interior">Обсудить интерьер</a>
+  </article>
+  <article class="srv-i">
+    <h3 class="cast h3">Ландшафт</h3>
+    <p>Рельеф, подпорные стены, дорожки, сад и&nbsp;свет на&nbsp;участке. Работаем с&nbsp;тем, что уже растёт.</p>
+    <p class="pr">от 250 000 ₽<span>за участок до&nbsp;15 соток</span></p>
+    <a class="ln" href="contact.html?t=house">Обсудить участок</a>
+  </article>
+  <article class="srv-i">
+    <h3 class="cast h3">Реконструкция</h3>
+    <p>Старые здания: обследуем, согласуем с&nbsp;охраной наследия и&nbsp;даём им вторую жизнь.</p>
+    <p class="pr">цена после обследования<span>само обследование — от&nbsp;2 недель</span></p>
+    <a class="ln" href="contact.html?t=rebuild">Обсудить здание</a>
+  </article>
+</section>
 
-<section class="cta w"><img src="img/s-p11.webp" alt="" loading="lazy"><p class="mono">(05) Новый проект</p><h2 data-split>Начнём<br>с участка</h2><a class="btn" href="contact.html" data-mag><span>Обсудить проект</span><i>→</i></a></section>
+<section class="method g" id="method" aria-labelledby="mt-h">
+  <div class="sec-h c"><h2 class="cast h2" id="mt-h">От участка до&nbsp;ключей</h2></div>
+  <ol class="mt-l">
+    <li><p class="mt-d">2 недели<span>шаг 1</span></p><h3 class="mt-n cast h3">Участок</h3><p class="mt-x">Приезжаем, снимаем рельеф, смотрим, откуда дует ветер и&nbsp;где встаёт солнце. Проверяем по&nbsp;документам, что и&nbsp;сколько здесь можно строить.</p></li>
+    <li><p class="mt-d">4–6 недель<span>шаг 2</span></p><h3 class="mt-n cast h3">Концепция</h3><p class="mt-x">Эскизы от&nbsp;руки, картонные макеты и&nbsp;первые визуализации. Перебираем идеи, пока не&nbsp;останется одна — та, с&nbsp;которой вы согласны жить.</p></li>
+    <li><p class="mt-d">3–4 месяца<span>шаг 3</span></p><h3 class="mt-n cast h3">Проект</h3><p class="mt-x">Рабочая документация: конструкции, инженерия, узлы. Считаем смету и&nbsp;помогаем выбрать подрядчика.</p></li>
+    <li><p class="mt-d">2–3 месяца<span>шаг 4</span></p><h3 class="mt-n cast h3">Разрешение</h3><p class="mt-x">Сами проходим согласования и&nbsp;получаем разрешение на&nbsp;строительство. Вам не&nbsp;нужно стоять в&nbsp;очередях.</p></li>
+    <li><p class="mt-d">вся стройка<span>шаг 5</span></p><h3 class="mt-n cast h3">Авторский надзор</h3><p class="mt-x">Каждую неделю на&nbsp;площадке: проверяем опалубку до&nbsp;заливки, а&nbsp;не&nbsp;после. От&nbsp;120 000 ₽ в&nbsp;месяц.</p></li>
+  </ol>
+  <p class="mt-sum">От первой встречи до&nbsp;разрешения на&nbsp;стройку обычно проходит 7–9 месяцев.</p>
+</section>
+
+<section class="mat g" id="mat" aria-labelledby="mat-h">
+  <div class="sec-h c"><h2 class="cast h2" id="mat-h">Шесть материалов</h2><p class="small" style="max-width:26em">Образцы, которые лежат у&nbsp;нас на&nbsp;столе на&nbsp;первой встрече. Больше нам обычно не&nbsp;нужно.</p></div>
+  <ul class="mat-g">
+    <li class="sw"><span class="sw-s m-con"></span><h3>Бетон</h3><p>Монолит с&nbsp;отпечатком доски. Не&nbsp;штукатурим и&nbsp;не&nbsp;красим.</p></li>
+    <li class="sw"><span class="sw-s m-lim"></span><h3>Известняк</h3><p>Из ближайшего карьера. Казанский павильон — камень из&nbsp;40&nbsp;км.</p></li>
+    <li class="sw"><span class="sw-s m-oak"></span><h3>Дуб</h3><p>Полы, двери, лестницы. Массив, не&nbsp;шпон.</p></li>
+    <li class="sw"><span class="sw-s m-stl"></span><h3>Сталь</h3><p>Чёрная и&nbsp;тонкая: перила, рамы, консоли.</p></li>
+    <li class="sw"><span class="sw-s m-gls"></span><h3>Стекло</h3><p>Окна без импостов — там, где есть на&nbsp;что смотреть.</p></li>
+    <li class="sw sw-sun"><span class="sw-s m-sun"><i></i></span><h3>Свет</h3><p>Бесплатный материал, если подумать о&nbsp;нём до&nbsp;заливки бетона.</p></li>
+  </ul>
+</section>
+
+<section class="cta g" id="cta" aria-labelledby="cta-h">
+  <h2 class="cast h2 c" id="cta-h">Начнём с&nbsp;участка</h2>
+  <div class="cta-t c">
+    <p class="lead">Пришлите адрес или кадастровый номер. Приедем, посмотрим рельеф и&nbsp;где встаёт солнце. Первый выезд по&nbsp;Москве и&nbsp;области бесплатно.</p>
+    <div class="acts">
+      <a class="slot" href="contact.html">Обсудить участок</a>
+      <a class="ln" href="tel:+74950000000">+7 495 000-00-00</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script><script src="js/kit.js?v=4"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

@@ -10,4 +10,4 @@ p11.webp  City Building — The Building Envelope (stocksnap, cc0) https://stock
 p12.webp  Minimalist Interior — Travel Adventures (stocksnap, cc0) https://stocksnap.io/photo/minimalist-interior-6HFG9L6JGC
 p13.webp  Vase Wall — Chimene Gaspar (stocksnap, cc0) https://stocksnap.io/photo/vase-wall-JGTJS8KF6Q
 p5.webp  Modern Architecture — One Idea LLC (stocksnap, cc0) https://stocksnap.io/photo/modern-architecture-5KVKHWWVEB
-s-*.webp  — карандашные эскизы, сделаны из тех же фото (обработка контуров).
+concrete.webp, lime.webp, oak.webp, steel.webp — текстуры бетона, известняка, дуба и стали, сгенерированы процедурно (шум SVG), собственная работа студии.
